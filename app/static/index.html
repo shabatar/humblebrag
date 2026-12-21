@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Humblebrag</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="side">
+  <a class="brand" href="#/write"><img src="icon.svg" alt="" width="30" height="30">Humblebrag</a>
+  <a class="new" href="#/write" id="new-post">New post</a>
+  <nav aria-label="Main">
+    <a href="#/library" data-nav="library">Library</a>
+    <a href="#/settings" data-nav="settings">Settings</a>
+  </nav>
+  <div id="recent" class="recent"></div>
+  <a id="ai-status" class="ai-status" href="#/settings">Checking local AI…</a>
+</header>
+<main id="view"></main>
+<div id="recorder" class="recorder" hidden role="status"></div>
+<div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+</body>
+</html>
